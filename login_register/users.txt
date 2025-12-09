@@ -1,0 +1,3 @@
+noor,amar.123mhmad@gmail.com,$2y$10$qLEnvevmhUr6E2VgBPe0HOkwsxMar6/yx5.3wdwR2OcCKPilsy23W,user
+sena,123456@gmail.com,$2y$10$/ephrtnujdULunQlHwWrCumBi9LDtJqWJB09othCAprpWOzrLL0SO,user
+Xman,noor@gmail.com,,admin

@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+/* إعادة تعيين الأنماط الأساسية (Reset) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", serif;
+}
+
+/* تنسيق الجسم لمركزة المحتوى وخلفية متدرجة */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+    color: #333;
+}
+
+.container {
+    margin: 0 15px;
+}
+
+/* نمط صندوق النموذج الأساسي (يخفي النموذج افتراضياً) */
+.form-box {
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    background: #ffff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: none; 
+}
+
+/* نمط لإظهار النموذج المُفعَّل بواسطة JavaScript */
+.form-box.active {
+    display: block; 
+}
+
+h2 {
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* نمط حقول الإدخال والاختيار */
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    background: #eeee;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* نمط الأزرار */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #7494ec;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 500;
+    margin-bottom: 20px;
+    transition: 0.5s;
+}
+
+/* تأثير التمرير على الزر */
+button:hover {
+    background: #6884d3;
+}
+
+/* نمط النص في أسفل النموذج */
+p {
+    font-size: 14.5px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* نمط الروابط داخل النص */
+p a {
+    color: #7494ec;
+    text-decoration: none;
+}
+
+/* تأثير التمرير على الروابط */
+p a:hover {
+    text-decoration: underline;
+}
